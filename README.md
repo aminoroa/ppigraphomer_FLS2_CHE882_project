@@ -1,4 +1,3 @@
-<div align="center"> <div>&nbsp;</div> <img src="docs/ppi_graphomer_title.png" width="300"/> </div>
 Introduction
 PPI-Graphomer was first set up according to the official GitHub repository:
 https://github.com/xiebaoshu058/PPI-Graphomer
